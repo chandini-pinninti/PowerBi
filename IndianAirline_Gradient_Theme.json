@@ -1,0 +1,41 @@
+{
+    "name": "Indian Airline Dark Blue Gradient",
+    "dataColors": [
+        "#0077b6",
+        "#00b4d8",
+        "#90e0ef",
+        "#48cae4",
+        "#023e8a"
+    ],
+    "background": "#0f2027",
+    "foreground": "#ffffff",
+    "tableAccent": "#00b4d8",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "color": {
+                    "solid": {
+                        "color": "#ffffff"
+                    }
+                },
+                "background": {
+                    "solid": {
+                        "color": "#0f2027"
+                    }
+                },
+                "fontSize": {
+                    "expr": {
+                        "Literal": {
+                            "Value": "12"
+                        }
+                    }
+                },
+                "labelColor": {
+                    "solid": {
+                        "color": "#ffffff"
+                    }
+                }
+            }
+        }
+    }
+}
